@@ -1,20 +1,21 @@
-# Trajectory EDA
+# EDA Notebook Workspace
 
-Analisis exploratorio y visualizacion de trayectorias geoespaciales (por ejemplo, migracion de aves) con notebooks que usan GeoPandas, MovingPandas, hvPlot/Bokeh y Plotly.
+Analisis exploratorio de los datos y visualizacion. Trabajo preliminar al procesamiento de datos para la construcción de modelos.
 
 ## Estructura
-- `notebooks/01_data_overview.ipynb`: notebook principal de EDA sobre trayectorias.
+- `notebooks/01_data_overview.ipynb`: notebook inicial para el análisis del dataset de telemetría.
 - `examples/bird-migration.ipynb`: ejemplo con datos de migracion en `examples/data/`.
 - `config/secrets.env.example`: plantilla de variables sensibles; define `PLATE_HMAC_KEY_B64`.
 - `config/secrets.env`: valores locales (no versionados).
 - `scripts/secret_generation.py`: genera un secreto Base64 de 32 bytes para `PLATE_HMAC_KEY_B64`.
-- `data/`: datos locales crudos/procesados (no versionados).
+- `data/raw/`: datos locales crudos/procesados (no versionados).
 - `reports/`: salidas exportadas (plots, CSVs, etc.).
 - `src/`: espacio para codigo productizable (actualmente vacio).
 
 ## Requisitos
 - Python 3.12
 - `pip` y entorno virtual recomendado (`python -m venv .venv`).
+- Las dependencias se encuentran definidas en requirements.txt.
 
 ## Instalacion
 1) Crear y activar el entorno virtual:
@@ -46,7 +47,3 @@ jupyter lab
 jupyter notebook
 ```
 - Coloca tus datasets locales en `data/` (o usa los de `examples/data/`) antes de ejecutar los notebooks.
-- Ajusta rutas/configuracion dentro de los notebooks segun tus fuentes de datos.
-
-## Notas
-- No hay tests automatizados definidos aun; si agregas modulos en `src/`, considera sumar tests y linting.
