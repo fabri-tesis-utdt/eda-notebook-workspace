@@ -2,6 +2,10 @@
 
 Analisis exploratorio de los datos y visualizacion. Trabajo preliminar al procesamiento de datos para la construcción de modelos.
 
+## Pages
+
+[Navegar Notebooks en HTML desde GitHub Pages](https://fabri-tesis-utdt.github.io/eda-notebook-workspace)
+
 ## Estructura
 - `notebooks/01_data_overview.ipynb`: notebook inicial para el análisis del dataset de telemetría.
 - `examples/bird-migration.ipynb`: ejemplo con datos de migracion en `examples/data/`.
