@@ -1,0 +1,4 @@
+﻿date_detected;dataset;issue;count;solvable?;how?
+13/12/2025;telemetry;telemetry starts or ends with no movement;;yes;trim non moving registries (vel=0) from start and end of day
+14/12/2025;telemetry;distance outliers;;;
+16/12/2025;telemetry;multiple stops during trip;;;
